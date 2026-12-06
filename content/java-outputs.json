@@ -1,0 +1,130 @@
+{
+ "62299324": {
+  "out": "2026-04-03 SATURDAY\n18 days\n2026-03-14T15:00+05:30[Asia/Kolkata]\nPT2H15M\n14 Mar 2026"
+ },
+ "05a9cdc7": {
+  "out": "72 -> pass\n95 -> distinction\n48 -> fail\n88 -> pass\n3 of 4 passed"
+ },
+ "08c9691d": {
+  "out": "task:Write tests\nsaved: [Write tests]\nrejected: asha has too many open tasks, saved: []"
+ },
+ "1000c3b6": {
+  "out": "{asha=[API, DB], ravi=[UI]}"
+ },
+ "11cb4b58": {
+  "out": "looking at a\nlooking at b\nlooking at c\nc"
+ },
+ "11d36235": {
+  "out": "false\ntrue\nHELLO\n3\ntodo | doing | done\ntrue true"
+ },
+ "26b2b11f": {
+  "out": "LIMIT 20 OFFSET 60\ntotalPages=5 hasNext=true\nthis page shows rows 61-80"
+ },
+ "293985cc": {
+  "out": "step 1, step 2, step 3"
+ },
+ "2a819976": {
+  "out": "",
+  "err": "Exception in thread \"main\" java.lang.IndexOutOfBoundsException: Index 3 out of bounds for length 1\n\tat Main.main(Main.java:10)"
+ },
+ "36ef0355": {
+  "out": "created InMemoryTaskRepository\ncreated TaskService\ncreated TaskController\n{\"open\": 2}\nsame service instance? true"
+ },
+ "38c7680f": {
+  "out": "Email[value=asha@example.com]",
+  "err": "Exception in thread \"main\" java.lang.IllegalArgumentException: invalid email: not-an-email\n\tat Main$1Email.<init>(Main.java:11)"
+ },
+ "42bb4d61": {
+  "out": "7\nfalse true\n[new list]\nSHIP IT!\n12"
+ },
+ "4861e773": {
+  "out": "true true\nASHA\nunknown\nHello asha\nguest"
+ },
+ "5b75f724": {
+  "out": "Page[items=[a, b], page=0, total=5] hasNext=true\nnone\n9 pear"
+ },
+ "61fa2e29": {
+  "out": "Write docs 3 [docs]"
+ },
+ "67187b30": {
+  "out": "TaskDto[id=1, title=Ship it, done=false]\nShip it\ntrue\nTaskDto[id=1, title=Ship it, done=true]"
+ },
+ "6edc6913": {
+  "out": "[a, b]",
+  "err": "Exception in thread \"main\" java.lang.UnsupportedOperationException\n\tat Main.main(Main.java:10)"
+ },
+ "7482360b": {
+  "out": "Asha has 4 open tasks\nAsha has 4 open tasks\n{\n  \"title\": \"Buy milk\",\n  \"done\": false\n}"
+ },
+ "7a6b4cc3": {
+  "out": "Rendering the task list:\n  SELECT * FROM task\n  SELECT * FROM project WHERE id = 10\n  SELECT * FROM project WHERE id = 11\n  SELECT * FROM project WHERE id = 12\n  SELECT * FROM project WHERE id = 13\nTotal queries: 5  <- that's 1 + N"
+ },
+ "7dea67bf": {
+  "out": "[DB schema, Login UI, CI pipeline]\nopen points: 13\nany done by meera? false"
+ },
+ "7e7810ea": {
+  "out": "OK, transaction tx-91\nDeclined: insufficient funds\nStill waiting"
+ },
+ "7eda27e4": {
+  "out": "All done!\nfalse"
+ },
+ "865c7fa0": {
+  "out": "true\nfalse"
+ },
+ "8a6df4bd": {
+  "out": "Java has 4 letters\nTypeScript has 10 letters\nSQL has 3 letters"
+ },
+ "8aba4d8b": {
+  "out": "task-7"
+ },
+ "8fe80f20": {
+  "out": "3\n3.5\n1\n-2147483648\n2147483648"
+ },
+ "a714bad2": {
+  "out": "[]\n[title: must not be blank, dueDate: must be a date in the present or in the future]"
+ },
+ "abec4967": {
+  "out": "open db\nopen file\nworking\nclose file\nclose db\ncaught boom"
+ },
+ "adc52002": {
+  "out": "EMAIL to asha: stand-up in 5 min\nEMAIL to ravi: stand-up in 5 min\nSMS to asha: stand-up in 5 min\nSMS to ravi: stand-up in 5 min"
+ },
+ "b18d690d": {
+  "out": "A long string: HELLO"
+ },
+ "b727da31": {
+  "out": "TODO / To do / open=true / ordinal=0\nIN_PROGRESS / In progress / open=true / ordinal=1\nDONE / Done / open=false / ordinal=2\nDone"
+ },
+ "bba13b9b": {
+  "out": "default\ntrue",
+  "err": "Exception in thread \"main\" java.lang.IllegalArgumentException: title must not be blank\n\tat Main.main(Main.java:11)"
+ },
+ "bc45011e": {
+  "out": "Underway\nweekend"
+ },
+ "bf42f960": {
+  "out": "Task#1(Write controller, done)\nTask#2(Write tests)\ncreated: 2"
+ },
+ "c34e0ccb": {
+  "out": "[ts, boot, spring, angular]"
+ },
+ "c69839d6": {
+  "out": "Task[id=1, title=Write docs]",
+  "err": "Exception in thread \"main\" Main$1TaskNotFoundException: Task 42 not found\n\tat Main.lambda$main$1(Main.java:15)"
+ },
+ "ce0cc253": {
+  "out": "Write docs\nHandled: Task 99 not found\nfinally always runs"
+ },
+ "d2c9b9c0": {
+  "out": "[build, test, deploy] size=3 first=build\n[java, spring] has spring? true\n{angular=3, react=1, vue=1}\n0\nangular -> 3\nreact -> 1\nvue -> 1"
+ },
+ "f64a1136": {
+  "out": "[auth, crud, login]"
+ },
+ "f7ee362b": {
+  "out": "Circle with area 3.1\nSquare with area 9.0"
+ },
+ "fb6a8ded": {
+  "out": "{asha=[A, C], ravi=[B]}\n{asha=13, ravi=3}\n[A, B, C]\nTask[title=B, owner=ravi, points=3]"
+ }
+}

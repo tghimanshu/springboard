@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Springboard · Spring Boot + Angular</title>
+<meta name="description" content="Spring Boot and Angular from the ground up, for Java developers: runnable TypeScript, verified Java examples, exercises and quizzes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='19' width='26' height='6' rx='3' fill='%236DB33F'/%3E%3Cpath d='M9 19 Q16 3 25 7' stroke='%23DD0031' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <a class="brand" href="#/">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="19" width="26" height="6" rx="3" fill="var(--spring)"/><path d="M9 19 Q16 3 25 7" stroke="var(--ng)" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      <span>Spring<b>board</b></span>
+    </a>
+    <div class="side-tools">
+      <input id="search" type="search" placeholder="Search lessons  ( / )" autocomplete="off" aria-label="Search lessons">
+      <div class="seg" role="group" aria-label="Filter by track">
+        <button type="button" data-filter="all" class="on">All</button>
+        <button type="button" data-filter="backend">Backend</button>
+        <button type="button" data-filter="frontend">Frontend</button>
+      </div>
+    </div>
+    <nav id="nav" aria-label="Course"></nav>
+    <div class="side-foot">
+      <a href="#/playground">Playground</a>
+      <button type="button" id="reset">Reset progress</button>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="main" id="main">
+    <header class="topbar">
+      <button type="button" class="menu" id="menu" aria-label="Open course menu">☰</button>
+      <span class="engine" id="engine" title="TypeScript runs in your browser; Java output was recorded from a real JDK">TypeScript runs in your browser</span>
+      <button type="button" class="theme" id="theme" aria-label="Toggle dark mode">◐</button>
+    </header>
+    <div id="view"><p class="loading">Loading course…</p></div>
+  </main>
+</div>
+<script src="assets/vendor/marked.min.js"></script>
+<script src="assets/vendor/highlight.min.js"></script>
+<script src="assets/java-shared.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

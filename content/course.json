@@ -1,0 +1,113 @@
+{
+  "title": "Springboard",
+  "modules": [
+    {
+      "file": "00-start.md",
+      "track": "start",
+      "title": "Start Here",
+      "blurb": "How the course works, the big picture of a Spring Boot + Angular app, setup, and reading errors."
+    },
+    {
+      "file": "01-java-core.md",
+      "track": "backend",
+      "title": "Java Refresher",
+      "blurb": "Types, strings, modern switch, classes, interfaces, records, enums, sealed types and exceptions."
+    },
+    {
+      "file": "02-modern-java.md",
+      "track": "backend",
+      "title": "Modern Java",
+      "blurb": "Collections, generics, lambdas, streams, Optional and java.time: the Java you read in every Spring service."
+    },
+    {
+      "file": "03-spring-core.md",
+      "track": "backend",
+      "title": "Spring Boot Foundations",
+      "blurb": "What Boot does for you, project anatomy and Maven, dependency injection (build one yourself), beans, config and profiles."
+    },
+    {
+      "file": "04-spring-web.md",
+      "track": "backend",
+      "title": "REST APIs with Spring MVC",
+      "blurb": "HTTP and REST, controllers, DTOs and validation, consistent errors, the three layers, CORS and API docs."
+    },
+    {
+      "file": "05-spring-data.md",
+      "track": "backend",
+      "title": "Data with Spring Data JPA",
+      "blurb": "Entities, repositories and queries, relationships and the N+1 problem, transactions, pagination and Flyway."
+    },
+    {
+      "file": "06-spring-testing.md",
+      "track": "backend",
+      "title": "Testing Spring Apps",
+      "blurb": "JUnit 5 and AssertJ, Mockito (after building a fake by hand), MockMvc slices and Testcontainers."
+    },
+    {
+      "file": "07-spring-security-prod.md",
+      "track": "backend",
+      "title": "Security & Production",
+      "blurb": "The security filter chain, JWT auth for an Angular client, logging, Actuator and shipping the jar."
+    },
+    {
+      "file": "08-js-basics.md",
+      "track": "frontend",
+      "title": "JavaScript for Java Developers",
+      "blurb": "From zero: values, === and truthiness, ?. and ??, functions and closures, objects, spread, array methods, this, modules."
+    },
+    {
+      "file": "09-typescript.md",
+      "track": "frontend",
+      "title": "TypeScript",
+      "blurb": "Annotations and inference, structural typing, unions and narrowing, strict null safety, generics and utility types."
+    },
+    {
+      "file": "10-async.md",
+      "track": "frontend",
+      "title": "Async JavaScript",
+      "blurb": "One thread and the event loop, promises, async/await, and calling HTTP APIs with fetch."
+    },
+    {
+      "file": "11-rxjs.md",
+      "track": "frontend",
+      "title": "RxJS & Observables",
+      "blurb": "Lazy push streams, operators, switchMap vs mergeMap vs concatMap vs exhaustMap, subjects, errors and leaks."
+    },
+    {
+      "file": "12-angular-basics.md",
+      "track": "frontend",
+      "title": "Angular Fundamentals",
+      "blurb": "The CLI and project layout, components, binding, @if/@for and pipes, inputs and outputs, and signals (build one yourself)."
+    },
+    {
+      "file": "13-angular-services.md",
+      "track": "frontend",
+      "title": "Services, HTTP & Routing",
+      "blurb": "Angular DI next to Spring's, HttpClient against your API, interceptors, routing, guards and lazy loading."
+    },
+    {
+      "file": "14-angular-forms.md",
+      "track": "frontend",
+      "title": "Forms, Lifecycle & Legacy Code",
+      "blurb": "Reactive forms and validators, server-side errors on the form, lifecycle and change detection, reading older Angular code."
+    },
+    {
+      "file": "15-angular-testing.md",
+      "track": "frontend",
+      "title": "Testing Angular",
+      "blurb": "Specs for services and components, HttpTestingController, E2E with Playwright, and the quality toolbelt."
+    },
+    {
+      "file": "16-capstone.md",
+      "track": "fullstack",
+      "title": "Capstone: TaskFlow",
+      "blurb": "Build one app end to end: Spring Boot API, Angular UI, dev proxy, debugging playbook, one-jar deploy with Postgres."
+    },
+    {
+      "file": "17-work-interviews.md",
+      "track": "fullstack",
+      "title": "On the Job & Interviews",
+      "blurb": "Navigating a real codebase, the PR workflow, Spring and Angular interview drills, and a 6-week plan."
+    }
+  ]
+}
