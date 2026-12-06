@@ -129,7 +129,8 @@ async function worker() {
     if (!ok) { javaBad++; problems.push(`${job.where}\n${(r.stderr || r.stdout).slice(-1200)}`); continue; }
     if (job.key) {
       const lines = r.stderr.split('\n').filter(Boolean);
-      const err = [lines[0], lines.find(l => /\bat Main\b/.test(l))].filter(Boolean).join('\n');
+      // Synthetic lambda names (lambda$main$0 vs $1) differ between JDK versions, so drop the counter.
+      const err = [lines[0], lines.find(l => /\bat Main\b/.test(l))].filter(Boolean).join('\n').replace(/(lambda\$\w+)\$\d+/g, '$1');
       outputs[job.key] = { out: r.stdout.replace(/\n$/, ''), ...(job.expect ? { err } : {}) };
     }
   }

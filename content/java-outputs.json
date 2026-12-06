@@ -110,7 +110,7 @@
  },
  "c69839d6": {
   "out": "Task[id=1, title=Write docs]",
-  "err": "Exception in thread \"main\" Main$1TaskNotFoundException: Task 42 not found\n\tat Main.lambda$main$1(Main.java:15)"
+  "err": "Exception in thread \"main\" Main$1TaskNotFoundException: Task 42 not found\n\tat Main.lambda$main(Main.java:15)"
  },
  "ce0cc253": {
   "out": "Write docs\nHandled: Task 99 not found\nfinally always runs"
